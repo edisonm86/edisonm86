@@ -20,6 +20,8 @@ For my UMGC capstone I planned the security program for a fictional company that
 
 In 2026 I wrote an outage playbook for the learning platforms my team supports, compiled incident reports, and wrote postmortems on them. Those documents are internal, so I built [separate templates and a fictional example](https://github.com/edisonm86/outage-playbook) to show how I approach it.
 
+I also built a browser tool that prepares learner reports for upload to our platforms. The work version is private, so [Roster formatter](https://github.com/edisonm86/roster-formatter) is a rewritten, generic version with fictional data.
+
 ## Troubleshooting write-ups
 
 - [Windows 11 won't install after a power outage](https://github.com/edisonm86/Windwos-11-Installation-Failuree---Postmortem): repair loops, a missing boot device, and a suspect NVMe drive
