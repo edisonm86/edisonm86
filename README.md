@@ -16,6 +16,10 @@ For my UMGC capstone I planned the security program for a fictional company that
 | [Implementation plan](https://github.com/edisonm86/Implementation-Plan) | Control selection, seven-phase rollout, target network architecture, $1.09M first-year budget |
 | [Board presentation](https://github.com/edisonm86/Summary-Presentation) | The strategy and plan condensed into slides with speaker notes |
 
+## Operations work
+
+In 2026 I wrote an outage playbook for the learning platforms my team supports, compiled incident reports, and wrote postmortems on them. Those documents are internal, so I built [separate templates and a fictional example](https://github.com/edisonm86/outage-playbook) to show how I approach it.
+
 ## Troubleshooting write-ups
 
 - [Windows 11 won't install after a power outage](https://github.com/edisonm86/Windwos-11-Installation-Failuree---Postmortem): repair loops, a missing boot device, and a suspect NVMe drive
