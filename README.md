@@ -1,6 +1,6 @@
 # Edison Maniwang
 
-I've spent five years at Merit America managing the learning platforms behind its IT Support, Cybersecurity, and Data Analytics programs. My background is in system administration and platform management, and I'm now working toward a security analyst role.
+I've worked at Merit America since May 2021, managing the learning platforms behind its IT Support, Cybersecurity, and Data Analytics programs. My background is in system administration and platform management, and I'm now working toward a security analyst role.
 
 I have a B.S. in Cybersecurity Management and Policy from UMGC and hold CompTIA Security+. This profile is where I keep my coursework, homelab notes, and write-ups.
 
@@ -26,7 +26,9 @@ In 2026 I wrote an outage playbook for the learning platforms my team supports, 
 
 ## In progress
 
-I'm building hands-on practice in SIEM and log analysis with Wazuh, packet analysis in Wireshark, vulnerability scanning with OpenVAS and Nessus, phishing analysis, incident response, introductory malware analysis, and SOC scenarios on LetsDefend. I'll link each write-up here when it's finished.
+I'm studying for the Salesforce Administrator certification and learning HighLevel administration.
+
+On the security side, I'm building hands-on practice in SIEM and log analysis with Wazuh, packet analysis in Wireshark, vulnerability scanning with OpenVAS and Nessus, phishing analysis, incident response, introductory malware analysis, and SOC scenarios on LetsDefend. I'll link each write-up here when it's finished.
 
 **Tools I'm working with:** Wazuh, Suricata, Wireshark, Splunk, TryHackMe, LetsDefend
 
