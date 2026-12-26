@@ -24,7 +24,7 @@ I also built a browser tool that prepares learner reports for upload to our plat
 
 ## Troubleshooting write-ups
 
-- [Windows 11 won't install after a power outage](https://github.com/edisonm86/Windwos-11-Installation-Failuree---Postmortem): repair loops, a missing boot device, and a suspect NVMe drive
+- [Windows 11 won't install after a power outage](https://github.com/edisonm86/windows-11-installation-failure-postmortem): repair loops, a missing boot device, and a suspect NVMe drive
 
 ## In progress
 
